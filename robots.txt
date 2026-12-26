@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hazhirghasemnezhad.github.io/sitemap.xml
